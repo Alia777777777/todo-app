@@ -1,17 +1,45 @@
-# state_task
+Flutter To-Do App
 
-A new Flutter project.
+A simple and clean To-Do application built with Flutter using the BLoC (Cubit) state management pattern
 
-## Getting Started
+ Features
 
-This project is a starting point for a Flutter application.
+-  Add new tasks
+-  Edit existing tasks
+-  Mark tasks as completed
+-  Toggle task completion
+-  Delete individual tasks
+-  Clear all completed tasks
+-  State management using Flutter Bloc (Cubit)
 
-A few resources to get you started if this is your first Flutter project:
+Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- flutter_bloc
+- Equatable
+- UUID
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Project Structure
+
+lib/
+│
+├── controllers/
+│   ├── task_cubit.dart
+│   └── task_state.dart
+│
+├── models/
+│   └── task_model.dart
+│
+└── main.dart
+
+Learning Objectives
+
+This project helped me practice:
+
+- Flutter Widgets
+- State Management with Cubit
+- Equatable
+- UUID package
+- Clean Project Structure
+- CRUD Operations
